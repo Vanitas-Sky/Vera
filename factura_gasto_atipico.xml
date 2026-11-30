@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="EXP" Folio="301" Fecha="2026-10-18T16:00:00" CondicionesDePago="Contado" SubTotal="120000.00" Moneda="MXN" Total="139200.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" FormaPago="03" LugarExpedicion="29950" NoCertificado="30001000000500003416" Certificado="MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5" Sello="MOCK_SELLO_ATIPICO">
+    <cfdi:Emisor Rfc="MCO080721KL9" Nombre="MAQUINARIA Y CAMIONES DE OCCIDENTE" RegimenFiscal="601"/>
+    <cfdi:Receptor Rfc="BIM011108DJ5" Nombre="BIMBO" DomicilioFiscalReceptor="29200" RegimenFiscalReceptor="601" UsoCFDI="I08"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto ClaveProdServ="24101600" Cantidad="1" ClaveUnidad="E48" Unidad="Unidad" Descripcion="Adquisicion de Montacargas Electrico de Alta Capacidad para Almacen" ValorUnitario="120000.00" Importe="120000.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="120000.00" Importe="19200.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="19200.00">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="120000.00" Importe="19200.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="5e89d12a-3333-4000-8000-000000000303" FechaTimbrado="2026-10-18T16:02:10" RfcProvCertif="SPR190613I52" SelloCFD="MOCK_SELLO_CFD_ATIPICO" NoCertificadoSAT="30001000000500003456" SelloSAT="MOCK_SELLO_SAT_ATIPICO"/>
+    </cfdi:Complemento>
+</cfdi:Comprobante>
