@@ -94,6 +94,10 @@
                         </x-dropdown-link>
                         @endif
 
+                        <x-dropdown-link :href="route('mobile.app')">
+                            {{ __('Descargar App Móvil') }}
+                        </x-dropdown-link>
+
                         <x-dropdown-link :href="route('privacy.show')" target="_blank">
                             {{ __('Aviso de Privacidad') }}
                         </x-dropdown-link>
@@ -194,6 +198,14 @@
                     {{ __('Auditores Externos') }}
                 </x-responsive-nav-link>
                 @endif
+
+                <x-responsive-nav-link :href="route('mobile.app')">
+                    {{ __('Descargar App Móvil') }}
+                </x-responsive-nav-link>
+
+                <x-responsive-nav-link :href="route('privacy.show')" target="_blank">
+                    {{ __('Aviso de Privacidad') }}
+                </x-responsive-nav-link>
 
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf

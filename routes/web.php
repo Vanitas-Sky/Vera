@@ -34,6 +34,22 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Ruta pública para descarga directa del APK (necesaria para escaneo QR desde el celular)
+Route::get('/descargar-apk', function () {
+    $rutasPosibles = [
+        public_path('downloads/vera-v1.2.4.apk'),
+        public_path('vera-v1.2.4.apk'),
+    ];
+
+    $archivo = collect($rutasPosibles)->first(fn ($ruta) => file_exists($ruta));
+
+    abort_unless($archivo !== null, 404, 'Instalador no disponible en el servidor.');
+
+    return response()->download($archivo, 'vera-v1.2.4.apk', [
+        'Content-Type' => 'application/vnd.android.package-archive',
+    ]);
+    })->name('apk.download');
+
 // =========================================================================
 // 1. RECUPERACIÓN DE CONTRASEÑA EN 2 PASOS (SOLO USUARIOS NO AUTENTICADOS)
 // =========================================================================
@@ -142,6 +158,11 @@ Route::middleware(['auth', 'verified', EnsureUserHasCompany::class])->group(func
     // Conciliación Bancaria y Perfil Fiscal
     Route::get('/conciliations', [ConciliationController::class, 'index'])->name('conciliations.index');
     Route::get('/company/profile', [CompanyProfileController::class, 'edit'])->name('company.profile');
+
+    //Descarga de la app móvil Vera Pocket
+    Route::get('/app-movil', function () {
+        return view('app-mobile');
+    })->name('mobile.app');
 });
 
 // =========================================================================
