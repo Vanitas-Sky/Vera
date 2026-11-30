@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="PPD" Folio="1042" Fecha="2026-08-15T11:30:00" CondicionesDePago="Crédito 30 días" SubTotal="40000.00" Moneda="MXN" Total="46400.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PPD" FormaPago="99" LugarExpedicion="29950" NoCertificado="30001000000500003416" Certificado="MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5" Sello="MOCK_SELLO_PPD_01">
+    <cfdi:Emisor Rfc="STI140512AB3" Nombre="SERVICIOS TECNOLOGICOS INTEGRALES DEL SURESTE" RegimenFiscal="601"/>
+    <cfdi:Receptor Rfc="BIM011108DJ5" Nombre="BIMBO" DomicilioFiscalReceptor="29200" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto ClaveProdServ="81111500" Cantidad="1" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Implementacion y Mantenimiento de Infraestructura de Red Servidores" ValorUnitario="40000.00" Importe="40000.00" ObjetoImp="02">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="40000.00" Importe="6400.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="6400.00">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="40000.00" Importe="6400.00" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="4a8f912b-a111-4000-8000-000000000101" FechaTimbrado="2026-08-15T11:32:00" RfcProvCertif="SPR190613I52" SelloCFD="MOCK_SELLO_CFD_PPD_01" NoCertificadoSAT="30001000000500003456" SelloSAT="MOCK_SELLO_SAT_PPD_01"/>
+    </cfdi:Complemento>
+</cfdi:Comprobante>
