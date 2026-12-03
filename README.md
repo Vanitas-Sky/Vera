@@ -48,3 +48,11 @@
    cd Vera
    composer install
    npm install && npm run build
+
+2. Equipo de Desarrollo
+
+José Alberto Gómez Vázquez — Desarrollador Principal (Arquitectura Backend, Motor CFDI, Integración Vera AI y API)
+
+Sergio Armando López Hernández — Colaborador de Desarrollo y Pruebas
+
+Jesús Efren Espinoza Perez — Colaboradora de Desarrollo y Pruebas
