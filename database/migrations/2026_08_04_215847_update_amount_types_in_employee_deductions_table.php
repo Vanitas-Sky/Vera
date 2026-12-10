@@ -9,8 +9,9 @@ return new class extends Migration
 {
     public function up(): void
     {
-        // 1. Matamos el ENUM y lo convertimos a VARCHAR(30) usando SQL nativo. 
-        DB::statement("ALTER TABLE employee_deductions MODIFY amount_type VARCHAR(30) NOT NULL");
+        if (DB::getDriverName() === 'mysql') {
+            DB::statement("ALTER TABLE employee_deductions MODIFY amount_type VARCHAR(30) NOT NULL");
+        }
 
         // 2. Actualizamos el registro "huérfano" para que coincida con la nueva regla
         DB::table('employee_deductions')
@@ -24,6 +25,8 @@ return new class extends Migration
             ->where('amount_type', 'percentage_net')
             ->update(['amount_type' => 'percentage']);
             
-        DB::statement("ALTER TABLE employee_deductions MODIFY amount_type ENUM('fixed', 'percentage', 'vsm') NOT NULL");
+        if (DB::getDriverName() === 'mysql') {
+            DB::statement("ALTER TABLE employee_deductions MODIFY amount_type ENUM('fixed', 'percentage', 'vsm') NOT NULL");
+        }
     }
 };
